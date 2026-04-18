@@ -1,0 +1,1151 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deutsch üben – Grammatik & Sprechen (A2–B1)</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap');
+
+  :root {
+    --bg: #f4f2ee;
+    --paper: #fff;
+    --ink: #1a1a1a;
+    --muted: #666;
+    --navy: #1a1a2e;
+    --gold: #ef9f27;
+    --line: #bbb;
+    --line-strong: #666;
+    --border: #ece8e0;
+    --soft: #f7f5f0;
+    --ok: #1d9e75;
+    --ok-bg: #ebf8f3;
+    --bad: #d64545;
+    --bad-bg: #fff0f0;
+  }
+
+  /* Screen hint from the original sheet */
+  .print-hint {
+    background: #fff8e1;
+    border: 1.5px solid #f59e0b;
+    border-radius: 10px;
+    padding: 14px 20px;
+    margin: 0 auto 18px;
+    max-width: 794px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13.5px;
+    color: #78350f;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .print-hint strong { font-weight: 600; }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    padding: 32px 16px 48px;
+  }
+
+  .page {
+    width: min(100%, 794px);
+    margin: 0 auto;
+    background: var(--paper);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 2px 24px rgba(0,0,0,0.08);
+  }
+
+  .header {
+    background: var(--navy);
+    color: #fff;
+    padding: 32px 40px 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  .header-left { flex: 1; }
+
+  .level-pill {
+    display: inline-block;
+    background: var(--gold);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: .08em;
+    padding: 4px 12px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+  }
+
+  .header h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 26px;
+    font-weight: 400;
+    line-height: 1.25;
+    color: #fff;
+    margin-bottom: 14px;
+  }
+
+  .meta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px;
+    font-size: 12px;
+    color: rgba(255,255,255,0.6);
+  }
+
+  .meta-row span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .meta-row span::before {
+    content: '';
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--gold);
+  }
+
+  .header-icons {
+    font-size: 30px;
+    opacity: .85;
+    display: flex;
+    gap: 8px;
+  }
+
+  .toolbar {
+    max-width: 794px;
+    margin: 0 auto 18px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .toolbar-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .toolbar-note {
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .tool-btn {
+    appearance: none;
+    border: 1.5px solid #d7d0c5;
+    background: #fff;
+    color: var(--navy);
+    padding: 10px 14px;
+    border-radius: 999px;
+    font: 600 13px 'DM Sans', sans-serif;
+    cursor: pointer;
+    transition: background .2s ease, color .2s ease, border-color .2s ease, transform .2s ease;
+  }
+
+  .tool-btn:hover,
+  .tool-btn:focus-visible {
+    background: #faf7f1;
+    border-color: #c8bda9;
+    outline: none;
+    transform: translateY(-1px);
+  }
+
+  .tool-btn.primary {
+    background: var(--navy);
+    color: #fff;
+    border-color: var(--navy);
+  }
+
+  .tool-btn.primary:hover,
+  .tool-btn.primary:focus-visible {
+    background: #111121;
+  }
+
+  .tool-btn.warn {
+    color: #8f2f2f;
+    border-color: #e8bcbc;
+    background: #fff7f7;
+  }
+
+  .info-bar {
+    background: var(--soft);
+    border-bottom: 1.5px solid var(--border);
+    padding: 10px 40px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px 32px;
+    font-size: 12.5px;
+    color: var(--muted);
+  }
+
+  .info-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .info-bar label {
+    font-weight: 600;
+    color: #333;
+  }
+
+  .body { padding: 32px 40px 40px; }
+
+  .section { margin-bottom: 30px; page-break-inside: avoid; }
+
+  .sec-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--accent);
+    flex-wrap: wrap;
+  }
+
+  .sec-num {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 700;
+    background: var(--accent);
+    color: #fff;
+    flex-shrink: 0;
+  }
+
+  .sec-title {
+    font-family: 'DM Serif Display', serif;
+    font-size: 17px;
+    font-weight: 400;
+    color: var(--navy);
+  }
+
+  .sec-emoji { font-size: 17px; }
+
+  .sec-sub {
+    margin-left: auto;
+    font-size: 11.5px;
+    color: #888;
+    font-style: italic;
+    max-width: 320px;
+    text-align: right;
+    line-height: 1.4;
+  }
+
+  .s1 { --accent: #1d9e75; }
+  .s2 { --accent: #378add; }
+  .s3 { --accent: #ef9f27; }
+  .s4 { --accent: #e24b4a; }
+  .s5 { --accent: #7f77dd; }
+  .s6 { --accent: #d4537e; }
+
+  table.vocab {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+
+  .table-wrap {
+    width: 100%;
+    overflow-x: auto;
+  }
+
+  table.vocab th {
+    background: var(--soft);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    color: #888;
+    padding: 8px 12px;
+    text-align: left;
+    border-bottom: 1.5px solid #e0ddd6;
+  }
+
+  table.vocab td {
+    padding: 9px 12px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: middle;
+  }
+
+  table.vocab tr:last-child td { border-bottom: none; }
+  table.vocab td:first-child { font-weight: 600; color: #333; width: 22%; }
+
+  ol.ex-list {
+    list-style: none;
+    counter-reset: ex;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  ol.ex-list li {
+    counter-increment: ex;
+    font-size: 13px;
+    line-height: 1.6;
+    padding: 7px 0 6px 30px;
+    position: relative;
+    border-bottom: 1px solid var(--border);
+  }
+
+  ol.ex-list li:last-child { border-bottom: none; }
+
+  ol.ex-list li::before {
+    content: counter(ex) ".";
+    position: absolute;
+    left: 0;
+    font-size: 12px;
+    color: #999;
+    font-weight: 600;
+    top: 8px;
+  }
+
+  .item-word { color: var(--navy); font-style: italic; }
+
+  .tag-leicht,
+  .tag-mittel,
+  .tag-hard {
+    font-size: 10px;
+    font-weight: 600;
+    padding: 2px 7px;
+    border-radius: 10px;
+    margin-left: 6px;
+  }
+
+  .tag-leicht { background: #e1f5ee; color: #0f6e56; }
+  .tag-mittel { background: #e6f1fb; color: #185fa5; }
+  .tag-hard { background: #fcebeb; color: #a32d2d; }
+
+  .word-bank {
+    background: var(--soft);
+    border: 1px solid #e0ddd6;
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 12.5px;
+    color: #555;
+    margin-bottom: 12px;
+    line-height: 1.8;
+  }
+
+  .word-bank strong,
+  .vocab-box strong { color: var(--navy); font-weight: 600; }
+
+  .lueckentext {
+    font-size: 13.5px;
+    line-height: 2.6;
+    color: #222;
+    padding: 12px 16px;
+    background: #fdfcfa;
+    border: 1px solid #e8e4dc;
+    border-radius: 8px;
+  }
+
+  .gap-num {
+    font-size: 10px;
+    color: #aaa;
+    vertical-align: super;
+    margin-right: 1px;
+  }
+
+  .error-sentence {
+    font-style: italic;
+    color: #333;
+  }
+
+  .error-mark {
+    text-decoration: underline;
+    text-decoration-color: #e24b4a;
+    text-decoration-style: wavy;
+  }
+
+  .write-prompt {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 5px;
+  }
+
+  .write-starter {
+    font-size: 12px;
+    color: #999;
+    font-style: italic;
+    margin-bottom: 10px;
+  }
+
+  .write-lines { margin-bottom: 18px; }
+
+  .role-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+
+  .role-card {
+    border: 1.5px solid #e0ddd6;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  .role-card-head {
+    padding: 8px 14px;
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: .05em;
+    text-transform: uppercase;
+  }
+
+  .role-a .role-card-head { background: #e1f5ee; color: #0f6e56; }
+  .role-b .role-card-head { background: #e6f1fb; color: #185fa5; }
+
+  .role-card-body { padding: 12px 14px; background: #fdfcfa; }
+
+  .role-card-body p {
+    font-size: 12.5px;
+    font-style: italic;
+    color: #444;
+    margin-bottom: 5px;
+    padding-left: 10px;
+    border-left: 3px solid #e0ddd6;
+    line-height: 1.5;
+  }
+
+  .vocab-box {
+    margin-top: 12px;
+    background: var(--soft);
+    border-radius: 8px;
+    padding: 9px 14px;
+    font-size: 12px;
+    color: #555;
+  }
+
+  /* Inputs keep the minimal worksheet look but are fully editable */
+  .line-input,
+  .inline-gap,
+  .info-input,
+  .long-answer {
+    width: 100%;
+    font: inherit;
+    color: inherit;
+    background: transparent;
+    border: none;
+    border-bottom: 1.5px solid var(--line);
+    border-radius: 0;
+    padding: 2px 0 3px;
+    outline: none;
+    transition: border-color .2s ease, background .2s ease;
+  }
+
+  .line-input:focus,
+  .inline-gap:focus,
+  .info-input:focus,
+  .long-answer:focus {
+    border-bottom-color: var(--navy);
+  }
+
+  .line-input {
+    display: block;
+    min-height: 26px;
+    margin-top: 6px;
+  }
+
+  .inline-gap {
+    display: inline-block;
+    width: 84px;
+    min-width: 64px;
+    text-align: center;
+    border-bottom-color: var(--line-strong);
+    margin: 0 3px;
+    vertical-align: baseline;
+  }
+
+  .blank-field {
+    display: block;
+    width: 100%;
+  }
+
+  .info-input {
+    min-width: 160px;
+  }
+
+  .long-answer {
+    resize: vertical;
+    min-height: 92px;
+    line-height: 1.65;
+    padding-top: 4px;
+  }
+
+  .answer-shell {
+    position: relative;
+  }
+
+  .answer-shell.correct .line-input,
+  .answer-shell.correct .inline-gap,
+  .answer-shell.correct .info-input,
+  .answer-shell.correct .long-answer {
+    border-bottom-color: var(--ok);
+    background: linear-gradient(to top, rgba(29,158,117,0.10), rgba(29,158,117,0.10)) no-repeat bottom / 100% 65%;
+  }
+
+  .answer-shell.incorrect .line-input,
+  .answer-shell.incorrect .inline-gap,
+  .answer-shell.incorrect .info-input,
+  .answer-shell.incorrect .long-answer {
+    border-bottom-color: var(--bad);
+    background: linear-gradient(to top, rgba(214,69,69,0.10), rgba(214,69,69,0.10)) no-repeat bottom / 100% 65%;
+  }
+
+  .answer-shell .inline-solution {
+    display: none;
+    margin-top: 6px;
+    font-size: 11.5px;
+    color: #666;
+  }
+
+  .show-solutions .answer-shell .inline-solution {
+    display: block;
+  }
+
+  .show-solutions .solution-section {
+    display: block;
+  }
+
+  .solution-section {
+    display: none;
+    border-top: 2px dashed #e0ddd6;
+    padding-top: 28px;
+    margin-top: 8px;
+  }
+
+  .solution-section h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 20px;
+    color: var(--navy);
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .sol-block { margin-bottom: 20px; }
+
+  .sol-block h3 {
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    color: #888;
+    margin-bottom: 10px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .sol-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 24px; }
+
+  .sol-item {
+    font-size: 12.5px;
+    padding: 4px 0;
+    display: flex;
+    gap: 8px;
+    border-bottom: 1px solid #f0ede8;
+  }
+
+  .sol-n { color: #bbb; min-width: 20px; font-weight: 600; }
+  .sol-a { color: var(--navy); font-weight: 500; }
+  .sol-note { font-size: 11px; color: #999; font-style: italic; }
+
+  .status-bar {
+    margin: 0 40px 16px;
+    font-size: 12.5px;
+    color: var(--muted);
+    background: #faf7f1;
+    border: 1px solid #eee5d8;
+    border-radius: 10px;
+    padding: 10px 14px;
+  }
+
+  .footer {
+    background: var(--soft);
+    border-top: 1.5px solid var(--border);
+    padding: 12px 40px;
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 11px;
+    color: #aaa;
+    flex-wrap: wrap;
+  }
+
+  @media (max-width: 760px) {
+    body { padding: 18px 10px 28px; }
+    .print-hint,
+    .toolbar,
+    .page { max-width: 100%; }
+    .header,
+    .body,
+    .info-bar,
+    .footer { padding-left: 18px; padding-right: 18px; }
+    .header { flex-direction: column; }
+    .sec-sub {
+      margin-left: 0;
+      max-width: none;
+      text-align: left;
+    }
+    .role-grid,
+    .sol-grid { grid-template-columns: 1fr; }
+    .table-wrap { margin-right: -2px; }
+    table.vocab { font-size: 12px; min-width: 560px; }
+    table.vocab th,
+    table.vocab td { padding-left: 8px; padding-right: 8px; }
+    .inline-gap { width: 70px; }
+    .status-bar { margin-left: 18px; margin-right: 18px; }
+    .toolbar { align-items: stretch; }
+    .toolbar-actions,
+    .toolbar-note { width: 100%; }
+  }
+
+  @media print {
+    @page { size: A4; margin: 16mm 18mm; }
+    body { background: #fff; padding: 0; }
+    .print-hint,
+    .toolbar,
+    .status-bar { display: none !important; }
+    .page {
+      width: 100%;
+      box-shadow: none;
+      border-radius: 0;
+      margin: 0;
+    }
+    .solution-section { display: block; }
+    .header,
+    .info-bar,
+    .level-pill,
+    .tag-leicht,
+    .tag-mittel,
+    .tag-hard,
+    .role-a .role-card-head,
+    .role-b .role-card-head,
+    table.vocab th,
+    .word-bank,
+    .vocab-box {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .section { page-break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+
+<div class="print-hint">
+  <span>🖨️</span>
+  <span><strong>Als PDF exportieren:</strong> Drücke <strong>Strg+P</strong> (Windows) oder <strong>⌘+P</strong> (Mac) → Ziel: „Als PDF speichern" → Format: A4, Ränder: Standard → Speichern.</span>
+</div>
+
+<!-- Interaktive Werkzeugleiste -->
+<div class="toolbar">
+  <div class="toolbar-actions">
+    <button class="tool-btn primary" id="toggleSolutionsBtn" type="button">Lösungen anzeigen</button>
+    <button class="tool-btn" id="checkBtn" type="button">Antworten prüfen</button>
+    <button class="tool-btn warn" id="resetBtn" type="button">Zurücksetzen</button>
+  </div>
+  <div class="toolbar-note">Alle Eingaben werden automatisch im Browser gespeichert.</div>
+</div>
+
+<div class="page" id="worksheet">
+  <div class="header">
+    <div class="header-left">
+      <div class="level-pill">Niveau A2 → B1</div>
+      <h1>Deutsch üben –<br>Grammatik &amp; Sprechen</h1>
+      <div class="meta-row">
+        <span>Alltag &amp; Café</span>
+        <span>Freizeit</span>
+        <span>6 Übungen</span>
+        <span>Lösungsschlüssel inklusive</span>
+      </div>
+    </div>
+    <div class="header-icons">☕ 📚 🗣️</div>
+  </div>
+
+  <!-- Ausfüllbare Kopfdaten -->
+  <div class="info-bar">
+    <div class="info-item">
+      <label for="student-name">Name:</label>
+      <input class="info-input stored-field" id="student-name" data-storage-key="student-name" type="text">
+    </div>
+    <div class="info-item">
+      <label for="sheet-date">Datum:</label>
+      <input class="info-input stored-field" id="sheet-date" data-storage-key="sheet-date" type="text">
+    </div>
+    <div class="info-item">
+      <label for="course-name">Kurs:</label>
+      <input class="info-input stored-field" id="course-name" data-storage-key="course-name" type="text">
+    </div>
+  </div>
+
+  <div class="status-bar" id="statusBar">Du kannst direkt losschreiben. Mit „Antworten prüfen“ bekommst du eine einfache Selbstkontrolle für Übung 1–4.</div>
+
+  <div class="body">
+    <div class="section s1">
+      <div class="sec-header">
+        <div class="sec-num">1</div>
+        <div class="sec-title">Artikel &amp; Plural <span class="sec-emoji">📝</span></div>
+        <div class="sec-sub">Ergänze den bestimmten Artikel (der / die / das) und bilde den Plural.</div>
+      </div>
+      <div class="table-wrap">
+      <table class="vocab">
+        <thead>
+          <tr>
+            <th>Nomen</th>
+            <th>Artikel + Nomen</th>
+            <th>Plural</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Tasse</td>
+            <td><div class="answer-shell"><input class="line-input stored-field checkable" data-storage-key="u1-1-a" data-answer="die tasse" type="text"><div class="inline-solution">Lösung: die Tasse</div></div></td>
+            <td><div class="answer-shell"><input class="line-input stored-field checkable" data-storage-key="u1-1-b" data-answer="die tassen" type="text"><div class="inline-solution">Lösung: die Tassen</div></div></td>
+          </tr>
+          <tr>
+            <td>Buch</td>
+            <td><div class="answer-shell"><input class="line-input stored-field checkable" data-storage-key="u1-2-a" data-answer="das buch" type="text"><div class="inline-solution">Lösung: das Buch</div></div></td>
+            <td><div class="answer-shell"><input class="line-input stored-field checkable" data-storage-key="u1-2-b" data-answer="die bücher||die buecher" type="text"><div class="inline-solution">Lösung: die Bücher</div></div></td>
+          </tr>
+          <tr>
+            <td>Freund</td>
+            <td><div class="answer-shell"><input class="line-input stored-field checkable" data-storage-key="u1-3-a" data-answer="der freund" type="text"><div class="inline-solution">Lösung: der Freund</div></div></td>
+            <td><div class="answer-shell"><input class="line-input stored-field checkable" data-storage-key="u1-3-b" data-answer="die freunde" type="text"><div class="inline-solution">Lösung: die Freunde</div></div></td>
+          </tr>
+          <tr>
+            <td>Schlüssel</td>
+            <td><div class="answer-shell"><input class="line-input stored-field checkable" data-storage-key="u1-4-a" data-answer="der schlüssel||der schluessel" type="text"><div class="inline-solution">Lösung: der Schlüssel</div></div></td>
+            <td><div class="answer-shell"><input class="line-input stored-field checkable" data-storage-key="u1-4-b" data-answer="die schlüssel||die schluessel" type="text"><div class="inline-solution">Lösung: die Schlüssel</div></div></td>
+          </tr>
+          <tr>
+            <td>Kuchen</td>
+            <td><div class="answer-shell"><input class="line-input stored-field checkable" data-storage-key="u1-5-a" data-answer="der kuchen" type="text"><div class="inline-solution">Lösung: der Kuchen</div></div></td>
+            <td><div class="answer-shell"><input class="line-input stored-field checkable" data-storage-key="u1-5-b" data-answer="die kuchen" type="text"><div class="inline-solution">Lösung: die Kuchen</div></div></td>
+          </tr>
+          <tr>
+            <td>Wohnung</td>
+            <td><div class="answer-shell"><input class="line-input stored-field checkable" data-storage-key="u1-6-a" data-answer="die wohnung" type="text"><div class="inline-solution">Lösung: die Wohnung</div></div></td>
+            <td><div class="answer-shell"><input class="line-input stored-field checkable" data-storage-key="u1-6-b" data-answer="die wohnungen" type="text"><div class="inline-solution">Lösung: die Wohnungen</div></div></td>
+          </tr>
+          <tr>
+            <td>Fahrrad</td>
+            <td><div class="answer-shell"><input class="line-input stored-field checkable" data-storage-key="u1-7-a" data-answer="das fahrrad" type="text"><div class="inline-solution">Lösung: das Fahrrad</div></div></td>
+            <td><div class="answer-shell"><input class="line-input stored-field checkable" data-storage-key="u1-7-b" data-answer="die fahrräder||die fahrraeder" type="text"><div class="inline-solution">Lösung: die Fahrräder</div></div></td>
+          </tr>
+          <tr>
+            <td>Zeitung</td>
+            <td><div class="answer-shell"><input class="line-input stored-field checkable" data-storage-key="u1-8-a" data-answer="die zeitung" type="text"><div class="inline-solution">Lösung: die Zeitung</div></div></td>
+            <td><div class="answer-shell"><input class="line-input stored-field checkable" data-storage-key="u1-8-b" data-answer="die zeitungen" type="text"><div class="inline-solution">Lösung: die Zeitungen</div></div></td>
+          </tr>
+          <tr>
+            <td>Stuhl</td>
+            <td><div class="answer-shell"><input class="line-input stored-field checkable" data-storage-key="u1-9-a" data-answer="der stuhl" type="text"><div class="inline-solution">Lösung: der Stuhl</div></div></td>
+            <td><div class="answer-shell"><input class="line-input stored-field checkable" data-storage-key="u1-9-b" data-answer="die stühle||die stuehle" type="text"><div class="inline-solution">Lösung: die Stühle</div></div></td>
+          </tr>
+          <tr>
+            <td>Rechnung</td>
+            <td><div class="answer-shell"><input class="line-input stored-field checkable" data-storage-key="u1-10-a" data-answer="die rechnung" type="text"><div class="inline-solution">Lösung: die Rechnung</div></div></td>
+            <td><div class="answer-shell"><input class="line-input stored-field checkable" data-storage-key="u1-10-b" data-answer="die rechnungen" type="text"><div class="inline-solution">Lösung: die Rechnungen</div></div></td>
+          </tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+
+    <div class="section s2">
+      <div class="sec-header">
+        <div class="sec-num">2</div>
+        <div class="sec-title">Satzbau – Verb an Position 2 <span class="sec-emoji">🔢</span></div>
+        <div class="sec-sub">Bringe die Wörter in die richtige Reihenfolge.</div>
+      </div>
+      <ol class="ex-list">
+        <li>
+          <span class="item-word">gehe / ich / ins Café / jeden Morgen</span>
+          <span class="tag-leicht">leicht</span>
+          <div class="answer-shell"><input class="line-input stored-field checkable" data-storage-key="u2-1" data-answer="jeden morgen gehe ich ins café||jeden morgen gehe ich ins cafe" type="text"><div class="inline-solution">Lösung: Jeden Morgen gehe ich ins Café.</div></div>
+        </li>
+        <li>
+          <span class="item-word">hat / meine Schwester / gestern / einen Kaffee / bestellt</span>
+          <div class="answer-shell"><input class="line-input stored-field checkable" data-storage-key="u2-2" data-answer="meine schwester hat gestern einen kaffee bestellt" type="text"><div class="inline-solution">Lösung: Meine Schwester hat gestern einen Kaffee bestellt.</div></div>
+        </li>
+        <li>
+          <span class="item-word">im Park / oft / laufen / wir / am Wochenende</span>
+          <span class="tag-mittel">mittel</span>
+          <div class="answer-shell"><input class="line-input stored-field checkable" data-storage-key="u2-3" data-answer="am wochenende laufen wir oft im park" type="text"><div class="inline-solution">Lösung: Am Wochenende laufen wir oft im Park.</div></div>
+        </li>
+        <li>
+          <span class="item-word">das Buch / gelesen / habe / schon / ich</span>
+          <div class="answer-shell"><input class="line-input stored-field checkable" data-storage-key="u2-4" data-answer="das buch habe ich schon gelesen" type="text"><div class="inline-solution">Lösung: Das Buch habe ich schon gelesen.</div></div>
+        </li>
+        <li>
+          <span class="item-word">fahren / mit dem Fahrrad / zur Arbeit / er / immer</span>
+          <span class="tag-mittel">mittel</span>
+          <div class="answer-shell"><input class="line-input stored-field checkable" data-storage-key="u2-5" data-answer="er fährt immer mit dem fahrrad zur arbeit||er faehrt immer mit dem fahrrad zur arbeit" type="text"><div class="inline-solution">Lösung: Er fährt immer mit dem Fahrrad zur Arbeit.</div></div>
+        </li>
+        <li>
+          <span class="item-word">heute Abend / kochen / meine Freunde / für mich</span>
+          <div class="answer-shell"><input class="line-input stored-field checkable" data-storage-key="u2-6" data-answer="heute abend kochen meine freunde für mich||heute abend kochen meine freunde fuer mich" type="text"><div class="inline-solution">Lösung: Heute Abend kochen meine Freunde für mich.</div></div>
+        </li>
+        <li>
+          <span class="item-word">interessant / der Film / war / sehr / wirklich</span>
+          <span class="tag-hard">anspruchsvoll</span>
+          <div class="answer-shell"><input class="line-input stored-field checkable" data-storage-key="u2-7" data-answer="der film war wirklich sehr interessant" type="text"><div class="inline-solution">Lösung: Der Film war wirklich sehr interessant.</div></div>
+        </li>
+        <li>
+          <span class="item-word">gegangen / ins Kino / letztes Wochenende / wir / sind</span>
+          <span class="tag-hard">anspruchsvoll</span>
+          <div class="answer-shell"><input class="line-input stored-field checkable" data-storage-key="u2-8" data-answer="letztes wochenende sind wir ins kino gegangen" type="text"><div class="inline-solution">Lösung: Letztes Wochenende sind wir ins Kino gegangen.</div></div>
+        </li>
+      </ol>
+    </div>
+
+    <div class="section s3">
+      <div class="sec-header">
+        <div class="sec-num">3</div>
+        <div class="sec-title">Lückentext – Im Café ☕</div>
+        <div class="sec-sub">Fülle die Lücken mit dem richtigen Wort.</div>
+      </div>
+      <div class="word-bank">
+        <strong>Wörter zur Auswahl:</strong>&nbsp;
+        einen &nbsp;·&nbsp; die &nbsp;·&nbsp; am &nbsp;·&nbsp; an &nbsp;·&nbsp; in &nbsp;·&nbsp; hat &nbsp;·&nbsp; trinkt &nbsp;·&nbsp; geht &nbsp;·&nbsp; bestellt &nbsp;·&nbsp; auf &nbsp;·&nbsp; nach
+      </div>
+      <div class="lueckentext">
+        Jeden Morgen <span class="gap-num">1</span><span class="answer-shell"><input class="inline-gap stored-field checkable" data-storage-key="u3-1" data-answer="geht" type="text"><span class="inline-solution">geht</span></span> Clara
+        <span class="gap-num">2</span><span class="answer-shell"><input class="inline-gap stored-field checkable" data-storage-key="u3-2" data-answer="in" type="text"><span class="inline-solution">in</span></span> das kleine Café
+        <span class="gap-num">3</span><span class="answer-shell"><input class="inline-gap stored-field checkable" data-storage-key="u3-3" data-answer="an" type="text"><span class="inline-solution">an</span></span> der Ecke.
+        Sie setzt sich <span class="gap-num">4</span><span class="answer-shell"><input class="inline-gap stored-field checkable" data-storage-key="u3-4" data-answer="auf" type="text"><span class="inline-solution">auf</span></span> ihren Lieblingstisch
+        und <span class="gap-num">5</span><span class="answer-shell"><input class="inline-gap stored-field checkable" data-storage-key="u3-5" data-answer="trinkt" type="text"><span class="inline-solution">trinkt</span></span> immer
+        <span class="gap-num">6</span><span class="answer-shell"><input class="inline-gap stored-field checkable" data-storage-key="u3-6" data-answer="einen" type="text"><span class="inline-solution">einen</span></span> Cappuccino.
+        <span class="gap-num">7</span><span class="answer-shell"><input class="inline-gap stored-field checkable" data-storage-key="u3-7" data-answer="die" type="text"><span class="inline-solution">Die</span></span> Kellnerin kennt ihre Bestellung schon.
+        <span class="gap-num">8</span><span class="answer-shell"><input class="inline-gap stored-field checkable" data-storage-key="u3-8" data-answer="am" type="text"><span class="inline-solution">Am</span></span> Wochenende bleibt Clara länger
+        und liest <span class="gap-num">9</span><span class="answer-shell"><input class="inline-gap stored-field checkable" data-storage-key="u3-9" data-answer="in" type="text"><span class="inline-solution">in</span></span> ihrer Zeitung.
+        <span class="gap-num">10</span><span class="answer-shell"><input class="inline-gap stored-field checkable" data-storage-key="u3-10" data-answer="nach" type="text"><span class="inline-solution">Nach</span></span> der Arbeit trifft sie manchmal ihre Freundin dort.
+      </div>
+    </div>
+
+    <div class="section s4">
+      <div class="sec-header">
+        <div class="sec-num">4</div>
+        <div class="sec-title">Fehler korrigieren 🔍</div>
+        <div class="sec-sub">Jeder Satz hat einen Fehler. Schreibe den richtigen Satz.</div>
+      </div>
+      <ol class="ex-list">
+        <li>
+          <span class="error-sentence">Ich kaufe eine <span class="error-mark">neues</span> Buch im Buchladen.</span>
+          <div class="answer-shell"><input class="line-input stored-field checkable" data-storage-key="u4-1" data-answer="ich kaufe ein neues buch im buchladen" type="text"><div class="inline-solution">Lösung: Ich kaufe ein neues Buch im Buchladen.</div></div>
+        </li>
+        <li>
+          <span class="error-sentence">Die Kinder spielen gern im <span class="error-mark">Gartens</span>.</span>
+          <div class="answer-shell"><input class="line-input stored-field checkable" data-storage-key="u4-2" data-answer="die kinder spielen gern im garten" type="text"><div class="inline-solution">Lösung: Die Kinder spielen gern im Garten.</div></div>
+        </li>
+        <li>
+          <span class="error-sentence">Gestern <span class="error-mark">ich habe</span> Pizza gegessen.</span>
+          <div class="answer-shell"><input class="line-input stored-field checkable" data-storage-key="u4-3" data-answer="gestern habe ich pizza gegessen" type="text"><div class="inline-solution">Lösung: Gestern habe ich Pizza gegessen.</div></div>
+        </li>
+        <li>
+          <span class="error-sentence">Er trinkt jeden Morgen einen Tee <span class="error-mark">heiß</span>.</span>
+          <div class="answer-shell"><input class="line-input stored-field checkable" data-storage-key="u4-4" data-answer="er trinkt jeden morgen einen heißen tee||er trinkt jeden morgen einen heissen tee" type="text"><div class="inline-solution">Lösung: Er trinkt jeden Morgen einen heißen Tee.</div></div>
+        </li>
+        <li>
+          <span class="error-sentence">Wir haben drei <span class="error-mark">Stuhl</span> gekauft.</span>
+          <div class="answer-shell"><input class="line-input stored-field checkable" data-storage-key="u4-5" data-answer="wir haben drei stühle gekauft||wir haben drei stuehle gekauft" type="text"><div class="inline-solution">Lösung: Wir haben drei Stühle gekauft.</div></div>
+        </li>
+        <li>
+          <span class="error-sentence">Sie ist gegangen <span class="error-mark">nach Hause früh</span>.</span>
+          <span class="tag-hard">anspruchsvoll</span>
+          <div class="answer-shell"><input class="line-input stored-field checkable" data-storage-key="u4-6" data-answer="sie ist früh nach hause gegangen" type="text"><div class="inline-solution">Lösung: Sie ist früh nach Hause gegangen.</div></div>
+        </li>
+        <li>
+          <span class="error-sentence">Das Café hat sehr <span class="error-mark">gut</span> Kaffee.</span>
+          <span class="tag-hard">anspruchsvoll</span>
+          <div class="answer-shell"><input class="line-input stored-field checkable" data-storage-key="u4-7" data-answer="das café hat sehr guten kaffee||das cafe hat sehr guten kaffee" type="text"><div class="inline-solution">Lösung: Das Café hat sehr guten Kaffee.</div></div>
+        </li>
+      </ol>
+    </div>
+
+    <div class="section s5">
+      <div class="sec-header">
+        <div class="sec-num">5</div>
+        <div class="sec-title">Schreiben ✍️</div>
+        <div class="sec-sub">Schreibe mindestens 2–3 ganze Sätze.</div>
+      </div>
+
+      <div class="write-lines">
+        <p class="write-prompt">① Was hast du gestern gemacht?</p>
+        <p class="write-starter">Gestern habe ich …</p>
+        <textarea class="long-answer stored-field" data-storage-key="u5-1" rows="4"></textarea>
+      </div>
+
+      <div class="write-lines">
+        <p class="write-prompt">② Was machst du gern im Café?</p>
+        <p class="write-starter">Im Café trinke ich gern …</p>
+        <textarea class="long-answer stored-field" data-storage-key="u5-2" rows="4"></textarea>
+      </div>
+
+      <div class="write-lines">
+        <p class="write-prompt">③ Wie ist dein Lieblingsort in deiner Stadt? Beschreibe ihn.</p>
+        <p class="write-starter">Mein Lieblingsort ist …</p>
+        <textarea class="long-answer stored-field" data-storage-key="u5-3" rows="4"></textarea>
+      </div>
+    </div>
+
+    <div class="section s6">
+      <div class="sec-header">
+        <div class="sec-num">6</div>
+        <div class="sec-title">Sprechen – Rollenspiel: Im Café 🗣️</div>
+        <div class="sec-sub">Übt zu zweit. Person A = Kellner/in, Person B = Gast.</div>
+      </div>
+      <div class="role-grid">
+        <div class="role-card role-a">
+          <div class="role-card-head">Person A – Kellner / Kellnerin</div>
+          <div class="role-card-body">
+            <p>„Guten Tag! Was darf es sein?"</p>
+            <p>„Möchten Sie auch etwas essen?"</p>
+            <p>„Zusammen oder getrennt?"</p>
+            <p>„Einen Moment bitte, ich bringe es gleich."</p>
+          </div>
+        </div>
+        <div class="role-card role-b">
+          <div class="role-card-head">Person B – Gast</div>
+          <div class="role-card-body">
+            <p>„Ich hätte gerne einen Kaffee."</p>
+            <p>„Was können Sie empfehlen?"</p>
+            <p>„Was kostet der Kuchen?"</p>
+            <p>„Die Rechnung bitte!"</p>
+          </div>
+        </div>
+      </div>
+      <div class="vocab-box">
+        <strong>Nützliche Verben:</strong>&nbsp;
+        bestellen &nbsp;·&nbsp; zahlen &nbsp;·&nbsp; empfehlen &nbsp;·&nbsp; bringen &nbsp;·&nbsp; warten &nbsp;·&nbsp; kosten &nbsp;·&nbsp; nehmen &nbsp;·&nbsp; möchten
+      </div>
+    </div>
+
+    <div class="solution-section" id="solutionSection">
+      <h2>✅ Lösungsschlüssel</h2>
+
+      <div class="sol-block">
+        <h3>Übung 1 – Artikel &amp; Plural</h3>
+        <div class="sol-grid">
+          <div class="sol-item"><span class="sol-n">1</span><span class="sol-a">die Tasse → die Tassen</span></div>
+          <div class="sol-item"><span class="sol-n">2</span><span class="sol-a">das Buch → die Bücher</span></div>
+          <div class="sol-item"><span class="sol-n">3</span><span class="sol-a">der Freund → die Freunde</span></div>
+          <div class="sol-item"><span class="sol-n">4</span><span class="sol-a">der Schlüssel → die Schlüssel</span></div>
+          <div class="sol-item"><span class="sol-n">5</span><span class="sol-a">der Kuchen → die Kuchen</span></div>
+          <div class="sol-item"><span class="sol-n">6</span><span class="sol-a">die Wohnung → die Wohnungen</span></div>
+          <div class="sol-item"><span class="sol-n">7</span><span class="sol-a">das Fahrrad → die Fahrräder</span></div>
+          <div class="sol-item"><span class="sol-n">8</span><span class="sol-a">die Zeitung → die Zeitungen</span></div>
+          <div class="sol-item"><span class="sol-n">9</span><span class="sol-a">der Stuhl → die Stühle</span></div>
+          <div class="sol-item"><span class="sol-n">10</span><span class="sol-a">die Rechnung → die Rechnungen</span></div>
+        </div>
+      </div>
+
+      <div class="sol-block">
+        <h3>Übung 2 – Satzbau</h3>
+        <div style="display:flex;flex-direction:column;gap:3px">
+          <div class="sol-item"><span class="sol-n">1</span><span class="sol-a">Jeden Morgen gehe ich ins Café.</span></div>
+          <div class="sol-item"><span class="sol-n">2</span><span class="sol-a">Meine Schwester hat gestern einen Kaffee bestellt.</span></div>
+          <div class="sol-item"><span class="sol-n">3</span><span class="sol-a">Am Wochenende laufen wir oft im Park.</span></div>
+          <div class="sol-item"><span class="sol-n">4</span><span class="sol-a">Das Buch habe ich schon gelesen.</span></div>
+          <div class="sol-item"><span class="sol-n">5</span><span class="sol-a">Er fährt immer mit dem Fahrrad zur Arbeit.</span></div>
+          <div class="sol-item"><span class="sol-n">6</span><span class="sol-a">Heute Abend kochen meine Freunde für mich.</span></div>
+          <div class="sol-item"><span class="sol-n">7</span><span class="sol-a">Der Film war wirklich sehr interessant.</span></div>
+          <div class="sol-item"><span class="sol-n">8</span><span class="sol-a">Letztes Wochenende sind wir ins Kino gegangen.</span></div>
+        </div>
+      </div>
+
+      <div class="sol-block">
+        <h3>Übung 3 – Lückentext</h3>
+        <div class="sol-grid">
+          <div class="sol-item"><span class="sol-n">1</span><span class="sol-a">geht</span></div>
+          <div class="sol-item"><span class="sol-n">2</span><span class="sol-a">in</span></div>
+          <div class="sol-item"><span class="sol-n">3</span><span class="sol-a">an</span></div>
+          <div class="sol-item"><span class="sol-n">4</span><span class="sol-a">auf</span></div>
+          <div class="sol-item"><span class="sol-n">5</span><span class="sol-a">trinkt</span></div>
+          <div class="sol-item"><span class="sol-n">6</span><span class="sol-a">einen</span></div>
+          <div class="sol-item"><span class="sol-n">7</span><span class="sol-a">Die</span></div>
+          <div class="sol-item"><span class="sol-n">8</span><span class="sol-a">Am</span></div>
+          <div class="sol-item"><span class="sol-n">9</span><span class="sol-a">in</span></div>
+          <div class="sol-item"><span class="sol-n">10</span><span class="sol-a">Nach</span></div>
+        </div>
+      </div>
+
+      <div class="sol-block">
+        <h3>Übung 4 – Fehler korrigieren</h3>
+        <div style="display:flex;flex-direction:column;gap:3px">
+          <div class="sol-item"><span class="sol-n">1</span><span class="sol-a">Ich kaufe ein neues Buch im Buchladen.</span></div>
+          <div class="sol-item"><span class="sol-n">2</span><span class="sol-a">Die Kinder spielen gern im Garten.</span></div>
+          <div class="sol-item"><span class="sol-n">3</span><span class="sol-a">Gestern habe ich Pizza gegessen.</span></div>
+          <div class="sol-item"><span class="sol-n">4</span><span class="sol-a">Er trinkt jeden Morgen einen heißen Tee.</span></div>
+          <div class="sol-item"><span class="sol-n">5</span><span class="sol-a">Wir haben drei Stühle gekauft.</span></div>
+          <div class="sol-item"><span class="sol-n">6</span><span class="sol-a">Sie ist früh nach Hause gegangen.</span></div>
+          <div class="sol-item"><span class="sol-n">7</span><span class="sol-a">Das Café hat sehr guten Kaffee.</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch üben – Grammatik &amp; Sprechen · Niveau A2–B1</span>
+    <span>☕ 📚 🗣️ &nbsp; interaktive Version, lokal speicherbar</span>
+  </div>
+</div>
+
+<script>
+  // Eindeutiger Prefix, damit die Antworten dieses Arbeitsblatts separat im Browser gespeichert werden.
+  const STORAGE_PREFIX = 'perply-worksheet-a2b1-';
+  const worksheet = document.getElementById('worksheet');
+  const toggleSolutionsBtn = document.getElementById('toggleSolutionsBtn');
+  const checkBtn = document.getElementById('checkBtn');
+  const resetBtn = document.getElementById('resetBtn');
+  const statusBar = document.getElementById('statusBar');
+  const storedFields = Array.from(document.querySelectorAll('.stored-field'));
+  const checkableFields = Array.from(document.querySelectorAll('.checkable'));
+
+  // Vergleicht Antworten bewusst tolerant: Groß-/Kleinschreibung und einfache Satzzeichen werden ignoriert.
+  function normalizeText(value) {
+    return value
+      .toLowerCase()
+      .trim()
+      .replace(/[.,!?;:]/g, '')
+      .replace(/\s+/g, ' ');
+  }
+
+  function getStorageKey(field) {
+    return STORAGE_PREFIX + field.dataset.storageKey;
+  }
+
+  function saveField(field) {
+    localStorage.setItem(getStorageKey(field), field.value);
+  }
+
+  // Lädt alle bereits gespeicherten Antworten beim Öffnen der Datei wieder in die Eingabefelder.
+  function loadFields() {
+    storedFields.forEach((field) => {
+      const savedValue = localStorage.getItem(getStorageKey(field));
+      if (savedValue !== null) {
+        field.value = savedValue;
+      }
+    });
+  }
+
+  // Entfernt die Farbmarkierungen der Selbstkontrolle.
+  function clearFeedback() {
+    document.querySelectorAll('.answer-shell').forEach((shell) => {
+      shell.classList.remove('correct', 'incorrect');
+    });
+  }
+
+  // Ein Feld darf mehrere richtige Lösungen haben, getrennt durch "||".
+  function fieldIsCorrect(field) {
+    const expectedAnswers = field.dataset.answer.split('||').map(normalizeText);
+    return expectedAnswers.includes(normalizeText(field.value));
+  }
+
+  // Prüft alle automatisch bewertbaren Aufgaben aus Übung 1 bis 4.
+  function checkAnswers() {
+    let answered = 0;
+    let correct = 0;
+
+    checkableFields.forEach((field) => {
+      const shell = field.closest('.answer-shell');
+      const hasContent = normalizeText(field.value) !== '';
+
+      shell.classList.remove('correct', 'incorrect');
+
+      if (!hasContent) {
+        return;
+      }
+
+      answered += 1;
+
+      if (fieldIsCorrect(field)) {
+        correct += 1;
+        shell.classList.add('correct');
+      } else {
+        shell.classList.add('incorrect');
+      }
+    });
+
+    if (answered === 0) {
+      statusBar.textContent = 'Noch nichts zum Prüfen eingetragen. Schreibe zuerst ein paar Antworten.';
+      return;
+    }
+
+    statusBar.textContent = 'Geprüft: ' + correct + ' von ' + answered + ' beantworteten Feldern sind richtig.';
+  }
+
+  // Blendet den Lösungsteil ein oder aus und aktualisiert dabei direkt die Selbstkontrolle.
+  function toggleSolutions() {
+    const showSolutions = !worksheet.classList.contains('show-solutions');
+    worksheet.classList.toggle('show-solutions', showSolutions);
+    toggleSolutionsBtn.textContent = showSolutions ? 'Lösungen ausblenden' : 'Lösungen anzeigen';
+
+    if (showSolutions) {
+      checkAnswers();
+      statusBar.textContent = 'Lösungen sind sichtbar. Richtige Antworten sind grün markiert, falsche rot.';
+    } else {
+      clearFeedback();
+      statusBar.textContent = 'Lösungen sind wieder ausgeblendet.';
+    }
+  }
+
+  // Löscht alle Eingaben aus dem Formular und aus localStorage.
+  function resetWorksheet() {
+    if (!window.confirm('Möchtest du wirklich alle Antworten löschen?')) {
+      return;
+    }
+
+    storedFields.forEach((field) => {
+      field.value = '';
+      localStorage.removeItem(getStorageKey(field));
+    });
+
+    worksheet.classList.remove('show-solutions');
+    toggleSolutionsBtn.textContent = 'Lösungen anzeigen';
+    clearFeedback();
+    statusBar.textContent = 'Alle Eingaben wurden gelöscht.';
+  }
+
+  loadFields();
+
+  // Beim Tippen wird jede Änderung direkt gespeichert, damit beim Neuladen nichts verloren geht.
+  storedFields.forEach((field) => {
+    field.addEventListener('input', () => {
+      saveField(field);
+
+      if (field.classList.contains('checkable') && worksheet.classList.contains('show-solutions')) {
+        checkAnswers();
+      }
+    });
+  });
+
+  toggleSolutionsBtn.addEventListener('click', toggleSolutions);
+  checkBtn.addEventListener('click', checkAnswers);
+  resetBtn.addEventListener('click', resetWorksheet);
+</script>
+</body>
+</html>
